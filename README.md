@@ -18,3 +18,7 @@ https://drive.google.com/file/d/1XlaADg8I6-4zzUjuZeiWBty9zfs9FMpZ/view?usp=shari
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+
+
+#Live App:
+ https://ai-career-development-hackathon-anexhkizrezt2drv95yqkf.streamlit.app/
