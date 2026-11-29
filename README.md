@@ -18,6 +18,7 @@ https://drive.google.com/file/d/1XlaADg8I6-4zzUjuZeiWBty9zfs9FMpZ/view?usp=shari
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   streamlit run app.py
 
 
 #Live App:
